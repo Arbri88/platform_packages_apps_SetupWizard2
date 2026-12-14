@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Private OS controls</string>
+    <string name="brand">Private OS</string>
+    <string name="title">Privacy controls</string>
+    <string name="device">Device</string>
+    <string name="apps">Apps</string>
+    <string name="network">Network</string>
+    <string name="security">Security &amp; privacy</string>
+    <string name="lock_set">PIN, pattern or password set</string>
+    <string name="lock_absent">No secure lock set</string>
+    <string name="location">Location</string>
+    <string name="location_on">On for this profile</string>
+    <string name="location_off">Off for this profile</string>
+    <string name="notification_access">Notification access</string>
+    <string name="notification_hint">See which apps can read alerts</string>
+    <string name="manage_apps">App permissions</string>
+    <string name="manage_apps_hint">Choose an app to review its access</string>
+    <string name="vpn">VPN</string>
+    <string name="vpn_on">In use on this connection</string>
+    <string name="vpn_off">No VPN on this connection</string>
+    <string name="network_settings">Network settings</string>
+    <string name="dns_on">Private DNS active</string>
+    <string name="dns_off">Private DNS inactive</string>
+    <string name="offline">No active connection</string>
+    <string name="unknown">Status unavailable</string>
+    <string name="unavailable">This settings page is unavailable on this device.</string>
+    <string name="footer">Tap a row to open system settings. Status updates when you return.</string>
+</resources>

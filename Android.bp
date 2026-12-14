@@ -17,7 +17,10 @@ android_app {
         "setupdesign",
     ],
 
-    required: ["etc_permissions_app.grapheneos.setupwizard"],
+    required: [
+        "etc_permissions_app.grapheneos.setupwizard",
+        "PrivateOSControls",
+    ],
 }
 
 prebuilt_etc {
