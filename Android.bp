@@ -9,7 +9,8 @@ android_app {
     system_ext_specific: true,
     platform_apis: true,
 
-    overrides: ["Provision"],
+    // Use our first-run flow on SDK phones instead of auto-completing setup.
+    overrides: ["Provision", "SdkSetup"],
 
     static_libs: [
         "androidx.core_core",
